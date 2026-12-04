@@ -1,0 +1,21 @@
+package.json
+  s_deec0e348e32ce::t_8af7dd81b04c94 13-14
+yarn.lock
+  s_deec0e348e32ce::t_e98f0fb07bcb34 472,504-510,560-563,565-568,640-647,714,721-724,726-727,729-732,791-797,844-852,868-877,883-899,1132-1135,1137-1140,1144-1146,1178-1182,1197-1220,1252-1256,1267-1278,1286-1292,1304-1311,1432-1436,1470,1509,1524-1528,1566-1569,1690-1694,1828-1832
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aca74d54352b329021b5a8b6d697c12013628c23",
+  "prompts": {},
+  "sessions": {
+    "s_deec0e348e32ce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "18169416-ab35-41ec-b7cc-5a72207646f7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "kaushikb9 <kaushik.bhat@razorpay.com>"
+    }
+  }
+}
